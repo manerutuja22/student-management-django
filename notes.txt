@@ -1,0 +1,18 @@
+=>create folder
+=>create venv
+=>activate
+=>install django
+=>create proeject
+=>runserver
+=>create app
+=>add app in settings 
+=>create models 
+=>makemigrations
+=>migrate
+=>register models in admin.py (students)
+=>createsuperuser
+=>runserver
+
+=>Authentications
+-->create templates folder
+-->add setting 

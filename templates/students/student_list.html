@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>Students List</h3>
+
+<a href="/students/add/">Add Student</a>
+
+<br><br>
+
+<form method="GET">
+<input type="text" name="search" placeholder="Search by name">
+<button type="submit">Search</button>
+</form>
+
+<br>
+
+<table border="1">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Course</th>
+<th>Admission Date</th>
+<th>Actions</th>
+</tr>
+
+{% for student in students %}
+
+<tr>
+<td>{{ student.id }}</td>
+<td>{{ student.full_name }}</td>
+<td>{{ student.email }}</td>
+<td>{{ student.phone }}</td>
+<td>{{ student.course }}</td>
+<td>{{ student.date_of_admission }}</td>
+
+<td>
+<a href="/students/edit/{{ student.id }}/">Edit</a> |
+<a href="/students/delete/{{ student.id }}/">Delete</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}

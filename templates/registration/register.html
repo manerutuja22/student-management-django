@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>User Registration</h3>
+
+<form method="POST">
+{% csrf_token %}
+
+<label>Username</label>
+<input type="text" name="username" required>
+
+<br><br>
+
+<label>Password</label>
+<input type="password" name="password" required>
+
+<br><br>
+
+<label>Confirm Password</label>
+<input type="password" name="confirm" required>
+
+<br><br>
+
+<button type="submit">Register</button>
+
+</form>
+
+{% endblock %}

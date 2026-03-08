@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3>Student Form</h3>
+
+<form method="POST">
+{% csrf_token %}
+
+<label>Name</label>
+<input type="text" name="name" value="{{ student.full_name }}" required>
+
+<br><br>
+
+<label>Email</label>
+<input type="email" name="email" value="{{ student.email }}" required>
+
+<br><br>
+
+<label>Phone</label>
+<input type="text" name="phone" value="{{ student.phone }}" required>
+
+<br><br>
+
+<label>Course</label>
+<input type="text" name="course" value="{{ student.course }}" required>
+
+<br><br>
+
+<label>Admission Date</label>
+<input type="date" name="admission" value="{{ student.date_of_admission }}" required>
+
+<br><br>
+
+<button type="submit">Save</button>
+
+</form>
+
+{% endblock %}
